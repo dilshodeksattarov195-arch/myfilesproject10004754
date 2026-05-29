@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartsecrypt",
+        "uuid": 46194618,
+        "checksum": "jac3ie"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
